@@ -21,7 +21,7 @@ Issues are an **open pool of 190 slots** (180 students + 10 spare). Any student 
 | Issues | 2 per slot, 380 in total. Part 1 = Tasks 1, 2, 3; Part 2 = Tasks 4, 5. One PR per issue, and CI passes only when the PR finishes every task of one part |
 | Revert task | **Hard variant**: revert causes a conflict the student must resolve |
 | Cherry-pick task | Pick 2 of 3 commits with `git cherry-pick -x` |
-| Class page task | One shared `site/index.html`, one line per 3-digit Roll No (`001`–`181`); deployed to GitHub Pages on every push to `main` |
+| Class page task | One shared `site/index.html`, one line per 3-digit Roll No (`001`–`185`); deployed to GitHub Pages on every push to `main` |
 | GitHub setup | Done by script with `gh` (confirm before each push) |
 
 ## 3. Status
@@ -83,7 +83,7 @@ A student claims a free Part 1 issue, which gives them slot `sNNN`. Every part f
 - **Student does:** finds the line for their 3-digit Roll No and changes it to `<li id="r042">042 username</li>`.
 - **CI checks:**
   1. Every line except the student's own is the same as on `main`.
-  2. Their Roll No is 001–181, its line is still unfilled on `main`, and it has exactly the Name from their merged `students/<username>.md` (so Part 1 must be merged first).
+  2. Their Roll No is 001–185, its line is still unfilled on `main`, and it has exactly the Name from their merged `students/<username>.md` (so Part 1 must be merged first).
   3. The name has no `<`, `>`, `&` or `"`, so no HTML can reach the live page.
 - **Going live:** `.github/workflows/pages.yml` publishes only `site/` to GitHub Pages on every push to `main` that touches it.
 

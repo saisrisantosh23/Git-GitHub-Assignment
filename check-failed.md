@@ -44,7 +44,7 @@ If your PR fails CI checks, **do not close the PR or open a new one**. Fix the m
 
 - **Task 1 (`students/<you>.md`) failed**:
   - Filename must be your **lowercase GitHub username** (not your slot).
-  - `Name:` must be your GitHub username (not your real name), and `Roll No:` must be the last **3 digits** (`001`–`181`).
+  - `Name:` must be your GitHub username (not your real name), and `Roll No:` must be the last **3 digits** (`001`–`185`).
 
 - **Task 2 (bug fix) test failed**:
   - Run the test command for your language locally (`node --test ...` or `g++ -std=c++17 ...`) until it passes, commit, and push.

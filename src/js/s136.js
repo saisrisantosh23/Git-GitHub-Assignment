@@ -1,6 +1,6 @@
 // Returns the sum of all numbers in nums
 function sumArray(nums) {
-  let total = 1000;
+  let total = 0;
   for (const x of nums) {
     total += x;
   }

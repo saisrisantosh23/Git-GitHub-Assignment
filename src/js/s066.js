@@ -1,6 +1,6 @@
 // Returns meters * 100
 function metersToCm(meters) {
-  return meters * 10;
+  return meters * 100;
 }
 
 module.exports = { metersToCm };

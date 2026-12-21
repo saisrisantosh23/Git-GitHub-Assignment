@@ -7,7 +7,7 @@
 # usage: scripts/seed-site.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
-first=1 last=191  # Roll No 001 to 181, plus 182-191 for teacher testing
+first=1 last=191  # Roll No 001 to 185, plus 186-191 for teacher testing
 page=site/index.html
 mkdir -p site
 tmp=$(mktemp)

@@ -57,7 +57,7 @@ Name: <you>
 Roll No: 042
 ```
 
-`Name` is your GitHub username, not your real name. `Roll No` is only the last 3 digits of your roll number (001 to 181). This repo is public, so nothing else about you goes in it.
+`Name` is your GitHub username, not your real name. `Roll No` is only the last 3 digits of your roll number (001 to 185). This repo is public, so nothing else about you goes in it.
 
 ```bash
 git add students/<you>.md

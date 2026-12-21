@@ -27,7 +27,7 @@ task_body() { local slot=$1 task=$2
     name)
       echo "Create \`students/<your-github-username>.md\` (username in lowercase):"
       printf '\n```\nName: your-github-username\nRoll No: 042\n```\n'
-      echo; echo "Name is your GitHub username (not your real name). Roll No is only the **last 3 digits** of your roll number (001 to 181)." ;;
+      echo; echo "Name is your GitHub username (not your real name). Roll No is only the **last 3 digits** of your roll number (001 to 185)." ;;
     bug)
       local f test; f=$(ls src/*/"$slot".* 2>/dev/null) || { echo "no bug file for $slot" >&2; return 1; }
       test=$(ls tests/*/"$slot".test.*)

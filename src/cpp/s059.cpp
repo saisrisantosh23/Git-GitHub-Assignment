@@ -1,4 +1,3 @@
-// Returns true if n is even
 bool isEven(int n) {
-    return n % 2 == 1;
+    return n % 2 == 0;
 }
